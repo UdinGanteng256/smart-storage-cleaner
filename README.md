@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 📁 File Organizer - Smart Storage Cleaner
 
 A powerful local web application for organizing files, identifying unused files, and cleaning up storage space. Features an interactive network graph visualization and intelligent file detection to help you free up disk space.
